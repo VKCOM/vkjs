@@ -79,7 +79,7 @@
     "@swc/core": "^1.16.22",
     "@swc/plugin-transform-imports": "^18.0.3",
     "@types/node": "^26.6.11",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "concurrently": "^10.0.7",
     "cross-env": "^10.1.0",
     "global-jsdom": "^30.0.0",
