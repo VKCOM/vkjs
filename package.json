@@ -80,7 +80,7 @@
     "@swc/plugin-transform-imports": "^18.0.3",
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
-    "concurrently": "^10.0.7",
+    "concurrently": "^10.1.0",
     "cross-env": "^10.1.0",
     "global-jsdom": "^31.0.0",
     "jsdom": "^31.0.1",
